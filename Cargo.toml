@@ -1,0 +1,13 @@
+[package]
+name = "setpoint"
+version = "0.1.0"
+edition = "2021"
+description = "A small typed resource runtime for convergent reconciliation"
+license = "MIT"
+
+[lib]
+path = "src/lib.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
+
